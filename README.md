@@ -32,8 +32,7 @@ This repository contains beginner-friendly C programs prepared for the **Program
 | **Department / Year** | DS/ First Year |
 | **Division** | F |
 | **Academic Year** | 2026–2027 |
-| **Repository** | [PPS-Self-Learning]https://github.com/harshinde288-sudo/PPS-SELF-LEARNING
-
+| **Repository** | https://github.com/siddheshkanekar58-dot
 ## 🗂️ Assignments
 
 | Source file | Topic | What you’ll practice |
